@@ -1,0 +1,4 @@
+key.txt
+*.xlsx
+__pycache__/
+*.pyc
